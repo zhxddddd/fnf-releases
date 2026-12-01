@@ -33,3 +33,5 @@
 ## Sparkle
 
 - [v1.26.10-fnf3](https://github.com/zhxddddd/fnf-releases/releases/tag/sparkle-v1.26.10-fnf3) · 当前版本
+
+## ShellCrash
