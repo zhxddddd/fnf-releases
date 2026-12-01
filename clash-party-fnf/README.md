@@ -18,4 +18,4 @@ Modified third-party clients that provide chinese optimized routes, and preserve
 
 [此应用的全部版本 / All versions](https://github.com/zhxddddd/fnf-releases/blob/main/RELEASES.md#clash-party)
 
-[原版上游 / Upstream](https://github.com/mihomo-party-org/clash-party)  ·  [Foo&Friends. 官网 / Foo&Friends. Website](https://www.fnf.xyz)
+[原版上游 / Upstream](https://github.com/mihomo-party-org/clash-party) · [Foo&Friends. 官网 / Foo&Friends. Website](https://www.fnf.xyz/)
