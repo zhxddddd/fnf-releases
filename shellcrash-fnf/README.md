@@ -18,7 +18,6 @@ Modified third-party clients that provide chinese optimized routes, and preserve
 | OpenWrt（RISC-V） | v1.9.4-fnf3 | [RISC-V 64](https://github.com/zhxddddd/fnf-releases/releases/download/shellcrash-v1.9.4-fnf3/shellcrash-1.9.4-fnf3-openwrt-riscv64.tar.gz) |
 | OpenWrt（LoongArch） | v1.9.4-fnf3 | [LoongArch64](https://github.com/zhxddddd/fnf-releases/releases/download/shellcrash-v1.9.4-fnf3/shellcrash-1.9.4-fnf3-openwrt-loong64.tar.gz) |
 | OpenWrt（MIPS） | v1.9.4-fnf3 | [MIPS32 小端](https://github.com/zhxddddd/fnf-releases/releases/download/shellcrash-v1.9.4-fnf3/shellcrash-1.9.4-fnf3-openwrt-mipsle-softfloat.tar.gz) · [MIPS32 大端](https://github.com/zhxddddd/fnf-releases/releases/download/shellcrash-v1.9.4-fnf3/shellcrash-1.9.4-fnf3-openwrt-mips-softfloat.tar.gz) |
-| 文件校验 | v1.9.4-fnf3 | [SHA256SUMS](https://github.com/zhxddddd/fnf-releases/releases/download/shellcrash-v1.9.4-fnf3/SHA256SUMS) |
 
 [此应用的全部版本 / All versions](https://github.com/zhxddddd/fnf-releases/blob/main/RELEASES.md#shellcrash)
 
