@@ -52,5 +52,6 @@
 
 ## Foo&Friends. Official Client
 
-- [v0.9.0-fnf16（公测版）](https://github.com/zhxddddd/fnf-releases/releases/tag/fnf-official-client-v0.9.0-fnf16-beta) · 当前版本
+- [v0.9.0-fnf17（公测版）](https://github.com/zhxddddd/fnf-releases/releases/tag/fnf-official-client-v0.9.0-fnf17-beta) · 当前版本
+- [v0.9.0-fnf16（公测版）](https://github.com/zhxddddd/fnf-releases/releases/tag/fnf-official-client-v0.9.0-fnf16-beta)
 - [v0.1.0-fnf15（公测版）](https://github.com/zhxddddd/fnf-releases/releases/tag/fnf-official-client-v0.1.0-fnf15)
