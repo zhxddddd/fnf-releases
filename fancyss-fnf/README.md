@@ -6,19 +6,15 @@ Modified third-party clients that provide chinese optimized routes, and preserve
 
 ## fancyss fnf
 
-适用于安装了软件中心的兼容华硕路由器。Full 提供 Xray 和 AnyTLS，Lite 提供 Xray。
-
-**3.5.30-fnf3**
-
-| 原版平台 / Platform | 完整版 / Full | 精简版 / Lite |
+| 系统 / OS | 版本 / Version | 下载 / Downloads |
 | --- | --- | --- |
-| `arm` | [Full](https://github.com/zhxddddd/fnf-releases/releases/download/fancyss-v3.5.30-fnf3/fancyssfnf_3.5.30-fnf3_arm_full.tar.gz) | [Lite](https://github.com/zhxddddd/fnf-releases/releases/download/fancyss-v3.5.30-fnf3/fancyssfnf_3.5.30-fnf3_arm_lite.tar.gz) |
-| `hnd` | [Full](https://github.com/zhxddddd/fnf-releases/releases/download/fancyss-v3.5.30-fnf3/fancyssfnf_3.5.30-fnf3_hnd_full.tar.gz) | [Lite](https://github.com/zhxddddd/fnf-releases/releases/download/fancyss-v3.5.30-fnf3/fancyssfnf_3.5.30-fnf3_hnd_lite.tar.gz) |
-| `hnd_v8` | [Full](https://github.com/zhxddddd/fnf-releases/releases/download/fancyss-v3.5.30-fnf3/fancyssfnf_3.5.30-fnf3_hnd_v8_full.tar.gz) | [Lite](https://github.com/zhxddddd/fnf-releases/releases/download/fancyss-v3.5.30-fnf3/fancyssfnf_3.5.30-fnf3_hnd_v8_lite.tar.gz) |
-| `qca` | [Full](https://github.com/zhxddddd/fnf-releases/releases/download/fancyss-v3.5.30-fnf3/fancyssfnf_3.5.30-fnf3_qca_full.tar.gz) | [Lite](https://github.com/zhxddddd/fnf-releases/releases/download/fancyss-v3.5.30-fnf3/fancyssfnf_3.5.30-fnf3_qca_lite.tar.gz) |
-| `mtk` | [Full](https://github.com/zhxddddd/fnf-releases/releases/download/fancyss-v3.5.30-fnf3/fancyssfnf_3.5.30-fnf3_mtk_full.tar.gz) | [Lite](https://github.com/zhxddddd/fnf-releases/releases/download/fancyss-v3.5.30-fnf3/fancyssfnf_3.5.30-fnf3_mtk_lite.tar.gz) |
-| `ipq32` | [Full](https://github.com/zhxddddd/fnf-releases/releases/download/fancyss-v3.5.30-fnf3/fancyssfnf_3.5.30-fnf3_ipq32_full.tar.gz) | [Lite](https://github.com/zhxddddd/fnf-releases/releases/download/fancyss-v3.5.30-fnf3/fancyssfnf_3.5.30-fnf3_ipq32_lite.tar.gz) |
-| `ipq64` | [Full](https://github.com/zhxddddd/fnf-releases/releases/download/fancyss-v3.5.30-fnf3/fancyssfnf_3.5.30-fnf3_ipq64_full.tar.gz) | [Lite](https://github.com/zhxddddd/fnf-releases/releases/download/fancyss-v3.5.30-fnf3/fancyssfnf_3.5.30-fnf3_ipq64_lite.tar.gz) |
+| 梅林 · `arm` | v3.5.30-fnf3 | [Full（包含 Xray 和 AnyTLS 内核）](https://github.com/zhxddddd/fnf-releases/releases/download/fancyss-v3.5.30-fnf3/fancyssfnf_3.5.30-fnf3_arm_full.tar.gz) · [Lite（包含 Xray 内核）](https://github.com/zhxddddd/fnf-releases/releases/download/fancyss-v3.5.30-fnf3/fancyssfnf_3.5.30-fnf3_arm_lite.tar.gz) |
+| 梅林 · `hnd` | v3.5.30-fnf3 | [Full（包含 Xray 和 AnyTLS 内核）](https://github.com/zhxddddd/fnf-releases/releases/download/fancyss-v3.5.30-fnf3/fancyssfnf_3.5.30-fnf3_hnd_full.tar.gz) · [Lite（包含 Xray 内核）](https://github.com/zhxddddd/fnf-releases/releases/download/fancyss-v3.5.30-fnf3/fancyssfnf_3.5.30-fnf3_hnd_lite.tar.gz) |
+| 梅林 · `hnd_v8` | v3.5.30-fnf3 | [Full（包含 Xray 和 AnyTLS 内核）](https://github.com/zhxddddd/fnf-releases/releases/download/fancyss-v3.5.30-fnf3/fancyssfnf_3.5.30-fnf3_hnd_v8_full.tar.gz) · [Lite（包含 Xray 内核）](https://github.com/zhxddddd/fnf-releases/releases/download/fancyss-v3.5.30-fnf3/fancyssfnf_3.5.30-fnf3_hnd_v8_lite.tar.gz) |
+| 梅林 · `qca` | v3.5.30-fnf3 | [Full（包含 Xray 和 AnyTLS 内核）](https://github.com/zhxddddd/fnf-releases/releases/download/fancyss-v3.5.30-fnf3/fancyssfnf_3.5.30-fnf3_qca_full.tar.gz) · [Lite（包含 Xray 内核）](https://github.com/zhxddddd/fnf-releases/releases/download/fancyss-v3.5.30-fnf3/fancyssfnf_3.5.30-fnf3_qca_lite.tar.gz) |
+| 梅林 · `mtk` | v3.5.30-fnf3 | [Full（包含 Xray 和 AnyTLS 内核）](https://github.com/zhxddddd/fnf-releases/releases/download/fancyss-v3.5.30-fnf3/fancyssfnf_3.5.30-fnf3_mtk_full.tar.gz) · [Lite（包含 Xray 内核）](https://github.com/zhxddddd/fnf-releases/releases/download/fancyss-v3.5.30-fnf3/fancyssfnf_3.5.30-fnf3_mtk_lite.tar.gz) |
+| 梅林 · `ipq32` | v3.5.30-fnf3 | [Full（包含 Xray 和 AnyTLS 内核）](https://github.com/zhxddddd/fnf-releases/releases/download/fancyss-v3.5.30-fnf3/fancyssfnf_3.5.30-fnf3_ipq32_full.tar.gz) · [Lite（包含 Xray 内核）](https://github.com/zhxddddd/fnf-releases/releases/download/fancyss-v3.5.30-fnf3/fancyssfnf_3.5.30-fnf3_ipq32_lite.tar.gz) |
+| 梅林 · `ipq64` | v3.5.30-fnf3 | [Full（包含 Xray 和 AnyTLS 内核）](https://github.com/zhxddddd/fnf-releases/releases/download/fancyss-v3.5.30-fnf3/fancyssfnf_3.5.30-fnf3_ipq64_full.tar.gz) · [Lite（包含 Xray 内核）](https://github.com/zhxddddd/fnf-releases/releases/download/fancyss-v3.5.30-fnf3/fancyssfnf_3.5.30-fnf3_ipq64_lite.tar.gz) |
 
 [此应用的全部版本 / All versions](https://github.com/zhxddddd/fnf-releases/blob/main/RELEASES.md#fancyss)
 
