@@ -6,10 +6,10 @@ Sign in with your Foo&Friends account to view your plan and data usage, choose a
 
 | 系统 / OS | 版本 / Version | 下载 / Downloads |
 | --- | --- | --- |
-| Windows 10 / 11 x64 | 公测版 / Beta 0.9.2（Build 2） | [下载公测安装包 / Download beta installer](https://github.com/zhxddddd/fnf-releases/releases/download/fnf-official-client-v0.9.2-fnf2-beta/FooAndFriends-0.9.2-2-beta-windows-x64-setup.exe) |
+| Windows 10 / 11 x64 | 公测版 / Beta 0.9.3（Build 2） | [下载公测安装包 / Download beta installer](https://github.com/zhxddddd/fnf-releases/releases/download/fnf-official-client-v0.9.3-fnf2-beta/FooAndFriends-0.9.3-2-beta-windows-x64-setup.exe) |
 
-0.9.2 是提前提供的测试版。如果当前版本使用正常，无需更新。客户端平时只提示正式版更新，手动检查时也会显示可用的测试版。
+0.9.3（构建 2）是可选公测版。使用本版并开启「自动检查更新」后，登录进入首页时也会提示面板已发布的新版公测包。较早版本的用户可在「设置」中手动检查。若面板尚未发布此更新，可使用上方的安装包。
 
-Version 0.9.2 is a preview. If your current version works well, you can skip it. Automatic notifications are for stable releases. Checking manually also shows available previews.
+Version 0.9.3 (build 2) is an optional beta. With automatic update checks enabled, this build also checks for newer betas when you reach the home screen after signing in. In-app updates appear once the panel publishes them. On earlier versions, check manually in Settings or use the installer above.
 
-[公测版说明 / Beta release notes](https://github.com/zhxddddd/fnf-releases/releases/tag/fnf-official-client-v0.9.2-fnf2-beta) · [此应用的全部版本 / All versions](https://github.com/zhxddddd/fnf-releases/blob/main/RELEASES.md#foofriends-official-client) · [Foo&Friends. 官网 / Website](https://www.fnf.xyz/)
+[公测版说明 / Beta release notes](https://github.com/zhxddddd/fnf-releases/releases/tag/fnf-official-client-v0.9.3-fnf2-beta) · [此应用的全部版本 / All versions](https://github.com/zhxddddd/fnf-releases/blob/main/RELEASES.md#foofriends-official-client) · [Foo&Friends. 官网 / Website](https://www.fnf.xyz/)
