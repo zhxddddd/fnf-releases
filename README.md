@@ -199,6 +199,7 @@ Modified third-party clients that provide chinese optimized routes, and preserve
 | 系统 / OS | 版本 / Version | 下载 / Downloads |
 | --- | --- | --- |
 | Windows 10 / 11 | 正式版 / Stable 1.0.0（Build 1） | [x64 安装包 / x64 installer](https://github.com/zhxddddd/fnf-releases/releases/download/fnf-official-client-v1.0.0-fnf1/FooAndFriends-1.0.0-build1-windows-x64-setup.exe) |
+| Windows ARM64 | 正式版 / Stable 1.0.0（Build 1） | [ARM64 安装包 / ARM64 installer](https://github.com/zhxddddd/fnf-releases/releases/download/fnf-official-client-v1.0.0-fnf1/FooAndFriends-1.0.0-build1-windows-arm64-setup.exe) |
 
 [此应用的全部版本 / All versions](https://github.com/zhxddddd/fnf-releases/blob/main/RELEASES.md#foofriends-official-client) · [Foo&Friends. 官网 / Website](https://www.fnf.xyz/)
 <!-- client:fnf-official-client:end -->
