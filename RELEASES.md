@@ -17,7 +17,8 @@
 
 ## Clash Meta for Android
 
-- [v2.11.37-fnf3](https://github.com/zhxddddd/fnf-releases/releases/tag/clash-meta-android-v2.11.37-fnf3) · 当前版本
+- [v2.11.38-fnf4](https://github.com/zhxddddd/fnf-releases/releases/tag/clash-meta-android-v2.11.38-fnf4) · 当前版本
+- [v2.11.37-fnf3](https://github.com/zhxddddd/fnf-releases/releases/tag/clash-meta-android-v2.11.37-fnf3)
 - [v2.11.36-fnf2](https://github.com/zhxddddd/fnf-releases/releases/tag/clash-meta-android-v2.11.36-fnf2)
 - [v2.11.36-fnf1](https://github.com/zhxddddd/fnf-releases/releases/tag/clash-meta-android-v2.11.36-fnf1)
 
