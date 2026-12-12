@@ -45,7 +45,8 @@
 
 ## Nikki
 
-- [v1.26.2-fnf3](https://github.com/zhxddddd/fnf-releases/releases/tag/nikki-v1.26.2-fnf3) · 当前版本
+- [v1.27.0-fnf4](https://github.com/zhxddddd/fnf-releases/releases/tag/nikki-v1.27.0-fnf4) · 当前版本
+- [v1.26.2-fnf3](https://github.com/zhxddddd/fnf-releases/releases/tag/nikki-v1.26.2-fnf3)
 
 ## fancyss
 
