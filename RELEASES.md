@@ -4,7 +4,8 @@
 
 ## Clash Verge
 
-- [v2.5.10-fnf3](https://github.com/zhxddddd/fnf-releases/releases/tag/clash-verge-v2.5.10-fnf3) · 当前版本
+- [v2.5.10-fnf4](https://github.com/zhxddddd/fnf-releases/releases/tag/clash-verge-v2.5.10-fnf4) · 当前版本
+- [v2.5.10-fnf3](https://github.com/zhxddddd/fnf-releases/releases/tag/clash-verge-v2.5.10-fnf3)
 - [v2.5.10-fnf2](https://github.com/zhxddddd/fnf-releases/releases/tag/clash-verge-v2.5.10-fnf2)
 - [v2.5.10-fnf1](https://github.com/zhxddddd/fnf-releases/releases/tag/clash-verge-v2.5.10-fnf1)
 - [v2.5.9-fnf1](https://github.com/zhxddddd/fnf-releases/releases/tag/clash-verge-v2.5.9-fnf1)
