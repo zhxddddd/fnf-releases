@@ -39,7 +39,8 @@
 
 ## ShellCrash
 
-- [v1.9.4-fnf3](https://github.com/zhxddddd/fnf-releases/releases/tag/shellcrash-v1.9.4-fnf3) · 当前版本
+- [v1.9.4-fnf4](https://github.com/zhxddddd/fnf-releases/releases/tag/shellcrash-v1.9.4-fnf4) · 当前版本
+- [v1.9.4-fnf3](https://github.com/zhxddddd/fnf-releases/releases/tag/shellcrash-v1.9.4-fnf3)
 
 ## OpenClash
 
