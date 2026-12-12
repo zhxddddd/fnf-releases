@@ -8,9 +8,11 @@ Sign in with your Foo&Friends account to view your plan and data usage, choose a
 | --- | --- | --- |
 | Windows 10 / 11 x64 | 正式版 / Stable 1.0.0（Build 1） | [下载安装包 / Download installer](https://github.com/zhxddddd/fnf-releases/releases/download/fnf-official-client-v1.0.0-fnf1/FooAndFriends-1.0.0-build1-windows-x64-setup.exe) |
 | Windows ARM64 | 正式版 / Stable 1.0.0（Build 1） | [ARM64 安装包 / ARM64 installer](https://github.com/zhxddddd/fnf-releases/releases/download/fnf-official-client-v1.0.0-fnf1/FooAndFriends-1.0.0-build1-windows-arm64-setup.exe) |
+| macOS 13+ Apple Silicon | 正式版 / Stable 1.0.0（Build 1） | [Apple Silicon 安装包 / ARM64 DMG](https://github.com/zhxddddd/fnf-releases/releases/download/fnf-official-client-macos-v1.0.0-fnf1/FooAndFriends-1.0.0-build1-macos-arm64.dmg) |
+| macOS 13+ Intel | 正式版 / Stable 1.0.0（Build 1） | [Intel 安装包 / x64 DMG](https://github.com/zhxddddd/fnf-releases/releases/download/fnf-official-client-macos-v1.0.0-fnf1/FooAndFriends-1.0.0-build1-macos-x64.dmg) |
 
 开启「自动检查更新」后，客户端会在登录后和持续运行期间每 24 小时检查面板已发布的正式版。在「设置」中手动检查也可查看公测版。
 
 With automatic updates enabled, the client checks for stable releases published by the panel after sign-in and every 24 hours while running. Check manually in Settings to see available beta releases as well.
 
-[版本说明 / Release notes](https://github.com/zhxddddd/fnf-releases/releases/tag/fnf-official-client-v1.0.0-fnf1) · [此应用的全部版本 / All versions](https://github.com/zhxddddd/fnf-releases/blob/main/RELEASES.md#foofriends-official-client) · [Foo&Friends. 官网 / Website](https://www.fnf.xyz/)
+[Windows 版本 / Windows release](https://github.com/zhxddddd/fnf-releases/releases/tag/fnf-official-client-v1.0.0-fnf1) · [macOS 版本 / macOS release](https://github.com/zhxddddd/fnf-releases/releases/tag/fnf-official-client-macos-v1.0.0-fnf1) · [此应用的全部版本 / All versions](https://github.com/zhxddddd/fnf-releases/blob/main/RELEASES.md#foofriends-official-client) · [Foo&Friends. 官网 / Website](https://www.fnf.xyz/)

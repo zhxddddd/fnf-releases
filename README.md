@@ -200,6 +200,8 @@ Modified third-party clients that provide chinese optimized routes, and preserve
 | --- | --- | --- |
 | Windows 10 / 11 | 正式版 / Stable 1.0.0（Build 1） | [x64 安装包 / x64 installer](https://github.com/zhxddddd/fnf-releases/releases/download/fnf-official-client-v1.0.0-fnf1/FooAndFriends-1.0.0-build1-windows-x64-setup.exe) |
 | Windows ARM64 | 正式版 / Stable 1.0.0（Build 1） | [ARM64 安装包 / ARM64 installer](https://github.com/zhxddddd/fnf-releases/releases/download/fnf-official-client-v1.0.0-fnf1/FooAndFriends-1.0.0-build1-windows-arm64-setup.exe) |
+| macOS 13+ Apple Silicon | 正式版 / Stable 1.0.0（Build 1） | [Apple Silicon 安装包 / ARM64 DMG](https://github.com/zhxddddd/fnf-releases/releases/download/fnf-official-client-macos-v1.0.0-fnf1/FooAndFriends-1.0.0-build1-macos-arm64.dmg) |
+| macOS 13+ Intel | 正式版 / Stable 1.0.0（Build 1） | [Intel 安装包 / x64 DMG](https://github.com/zhxddddd/fnf-releases/releases/download/fnf-official-client-macos-v1.0.0-fnf1/FooAndFriends-1.0.0-build1-macos-x64.dmg) |
 
 [此应用的全部版本 / All versions](https://github.com/zhxddddd/fnf-releases/blob/main/RELEASES.md#foofriends-official-client) · [Foo&Friends. 官网 / Website](https://www.fnf.xyz/)
 <!-- client:fnf-official-client:end -->

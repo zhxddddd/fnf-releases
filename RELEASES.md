@@ -52,6 +52,7 @@
 
 ## Foo&Friends. Official Client
 
+- [macOS v1.0.0-fnf1](https://github.com/zhxddddd/fnf-releases/releases/tag/fnf-official-client-macos-v1.0.0-fnf1) · 当前版本
 - [v1.0.0-fnf1](https://github.com/zhxddddd/fnf-releases/releases/tag/fnf-official-client-v1.0.0-fnf1) · 当前版本
 - [v0.9.5-fnf1（公测版）](https://github.com/zhxddddd/fnf-releases/releases/tag/fnf-official-client-v0.9.5-fnf1-beta)
 - [v0.9.3-fnf2（公测版）](https://github.com/zhxddddd/fnf-releases/releases/tag/fnf-official-client-v0.9.3-fnf2-beta)
