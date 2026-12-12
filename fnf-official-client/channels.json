@@ -1,13 +1,3 @@
 {
-  "beta": null,
-  "platforms": {
-    "windows": {
-      "stable": "fnf-official-client-v1.0.0-fnf1",
-      "beta": null
-    },
-    "macos": {
-      "stable": "fnf-official-client-macos-v1.0.0-fnf1",
-      "beta": null
-    }
-  }
+  "beta": null
 }
