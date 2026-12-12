@@ -11,7 +11,8 @@
 
 ## FlClash
 
-- [v0.9.5-fnf3](https://github.com/zhxddddd/fnf-releases/releases/tag/flclash-v0.9.5-fnf3) · 当前版本
+- [v0.9.5-fnf4](https://github.com/zhxddddd/fnf-releases/releases/tag/flclash-v0.9.5-fnf4) · 当前版本
+- [v0.9.5-fnf3](https://github.com/zhxddddd/fnf-releases/releases/tag/flclash-v0.9.5-fnf3)
 - [v0.9.3-fnf2](https://github.com/zhxddddd/fnf-releases/releases/tag/flclash-v0.9.3-fnf2)
 - [v0.9.3-fnf1](https://github.com/zhxddddd/fnf-releases/releases/tag/flclash-v0.9.3-fnf1)
 
