@@ -29,7 +29,8 @@
 
 ## Bettbox
 
-- [v1.20.2-fnf3](https://github.com/zhxddddd/fnf-releases/releases/tag/bettbox-v1.20.2-fnf3) · 当前版本
+- [v1.20.4-fnf4](https://github.com/zhxddddd/fnf-releases/releases/tag/bettbox-v1.20.4-fnf4) · 当前版本
+- [v1.20.2-fnf3](https://github.com/zhxddddd/fnf-releases/releases/tag/bettbox-v1.20.2-fnf3)
 
 ## Sparkle
 
