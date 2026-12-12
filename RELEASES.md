@@ -50,7 +50,8 @@
 
 ## fancyss
 
-- [v3.5.30-fnf3](https://github.com/zhxddddd/fnf-releases/releases/tag/fancyss-v3.5.30-fnf3) · 当前版本
+- [v3.6.4-fnf4](https://github.com/zhxddddd/fnf-releases/releases/tag/fancyss-v3.6.4-fnf4) · 当前版本
+- [v3.5.30-fnf3](https://github.com/zhxddddd/fnf-releases/releases/tag/fancyss-v3.5.30-fnf3)
 
 ## Foo&Friends. Official Client
 
