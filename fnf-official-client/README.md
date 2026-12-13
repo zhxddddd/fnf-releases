@@ -12,6 +12,7 @@ Sign in with your Foo&Friends account to view your plan and data usage, choose a
 | macOS 13+ Intel | 正式版 / Stable 1.0.1（Build 1） | [Intel 安装包 / x64 DMG](https://github.com/zhxddddd/fnf-releases/releases/download/fnf-official-client-macos-v1.0.1-fnf1/FooAndFriends-1.0.1-build1-macos-x64.dmg) |
 | Android ARM64 | 正式版 / Stable 1.0.1（Build 1） | [64 位安装包 / ARM64 APK](https://github.com/zhxddddd/fnf-releases/releases/download/fnf-official-client-android-v1.0.1-fnf1/FooAndFriends-1.0.1-build1-android-arm64.apk) |
 | Android ARMv7 | 正式版 / Stable 1.0.1（Build 1） | [32 位安装包 / ARMv7 APK](https://github.com/zhxddddd/fnf-releases/releases/download/fnf-official-client-android-v1.0.1-fnf1/FooAndFriends-1.0.1-build1-android-armv7.apk) |
+| Android AMD64 (x86_64) | 正式版 / Stable 1.0.1（Build 1） | [x86_64 安装包 / AMD64 APK](https://github.com/zhxddddd/fnf-releases/releases/download/fnf-official-client-android-v1.0.1-fnf1/FooAndFriends-1.0.1-build1-android-x64.apk) |
 
 开启「自动检查更新」后，客户端会在登录后和持续运行期间每 24 小时检查面板已发布的正式版。在「设置」中手动检查也可查看公测版。
 

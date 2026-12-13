@@ -204,6 +204,7 @@ Modified third-party clients that provide chinese optimized routes, and preserve
 | macOS 13+ Intel | 正式版 / Stable 1.0.1（Build 1） | [Intel 安装包 / x64 DMG](https://github.com/zhxddddd/fnf-releases/releases/download/fnf-official-client-macos-v1.0.1-fnf1/FooAndFriends-1.0.1-build1-macos-x64.dmg) |
 | Android ARM64 | 正式版 / Stable 1.0.1（Build 1） | [64 位安装包 / ARM64 APK](https://github.com/zhxddddd/fnf-releases/releases/download/fnf-official-client-android-v1.0.1-fnf1/FooAndFriends-1.0.1-build1-android-arm64.apk) |
 | Android ARMv7 | 正式版 / Stable 1.0.1（Build 1） | [32 位安装包 / ARMv7 APK](https://github.com/zhxddddd/fnf-releases/releases/download/fnf-official-client-android-v1.0.1-fnf1/FooAndFriends-1.0.1-build1-android-armv7.apk) |
+| Android AMD64 (x86_64) | 正式版 / Stable 1.0.1（Build 1） | [x86_64 安装包 / AMD64 APK](https://github.com/zhxddddd/fnf-releases/releases/download/fnf-official-client-android-v1.0.1-fnf1/FooAndFriends-1.0.1-build1-android-x64.apk) |
 
 [此应用的全部版本 / All versions](https://github.com/zhxddddd/fnf-releases/blob/main/RELEASES.md#foofriends-official-client) · [Foo&Friends. 官网 / Website](https://www.fnf.xyz/)
 <!-- client:fnf-official-client:end -->
