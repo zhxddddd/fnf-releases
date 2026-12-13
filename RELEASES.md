@@ -60,7 +60,11 @@
 
 ## Foo&Friends. Official Client
 
-- [v1.0.0-fnf1](https://github.com/zhxddddd/fnf-releases/releases/tag/fnf-official-client-v1.0.0-fnf1) · 当前版本
+- [Windows v1.0.1-fnf1](https://github.com/zhxddddd/fnf-releases/releases/tag/fnf-official-client-windows-v1.0.1-fnf1) · 当前版本
+- [macOS v1.0.1-fnf1](https://github.com/zhxddddd/fnf-releases/releases/tag/fnf-official-client-macos-v1.0.1-fnf1) · 当前版本
+- [Android v1.0.1-fnf1](https://github.com/zhxddddd/fnf-releases/releases/tag/fnf-official-client-android-v1.0.1-fnf1) · 当前版本
+- [v1.0.0-fnf1](https://github.com/zhxddddd/fnf-releases/releases/tag/fnf-official-client-v1.0.0-fnf1)
+- [macOS v1.0.0-fnf1](https://github.com/zhxddddd/fnf-releases/releases/tag/fnf-official-client-macos-v1.0.0-fnf1)
 - [v0.9.5-fnf1（公测版）](https://github.com/zhxddddd/fnf-releases/releases/tag/fnf-official-client-v0.9.5-fnf1-beta)
 - [v0.9.3-fnf2（公测版）](https://github.com/zhxddddd/fnf-releases/releases/tag/fnf-official-client-v0.9.3-fnf2-beta)
 - [v0.9.2-fnf2（公测版）](https://github.com/zhxddddd/fnf-releases/releases/tag/fnf-official-client-v0.9.2-fnf2-beta)
