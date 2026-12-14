@@ -8,17 +8,23 @@ Modified third-party clients that provide chinese optimized routes, and preserve
 
 | 系统 / OS | 版本 / Version | 下载 / Downloads |
 | --- | --- | --- |
-| 梅林 · `arm` | v3.6.4-fnf4 | [Full（包含 Xray 和 AnyTLS 内核）](https://github.com/zhxddddd/fnf-releases/releases/download/fancyss-v3.6.4-fnf4/fancyssfnf_3.6.4-fnf4_arm_full.tar.gz) · [Lite（包含 Xray 和 AnyTLS 内核）](https://github.com/zhxddddd/fnf-releases/releases/download/fancyss-v3.6.4-fnf4/fancyssfnf_3.6.4-fnf4_arm_lite.tar.gz) |
-| 梅林 · `hnd` | v3.6.4-fnf4 | [Full（包含 Xray 和 AnyTLS 内核）](https://github.com/zhxddddd/fnf-releases/releases/download/fancyss-v3.6.4-fnf4/fancyssfnf_3.6.4-fnf4_hnd_full.tar.gz) · [Lite（包含 Xray 和 AnyTLS 内核）](https://github.com/zhxddddd/fnf-releases/releases/download/fancyss-v3.6.4-fnf4/fancyssfnf_3.6.4-fnf4_hnd_lite.tar.gz) |
-| 梅林 · `hnd_v8` | v3.6.4-fnf4 | [Full（包含 Xray 和 AnyTLS 内核）](https://github.com/zhxddddd/fnf-releases/releases/download/fancyss-v3.6.4-fnf4/fancyssfnf_3.6.4-fnf4_hnd_v8_full.tar.gz) · [Lite（包含 Xray 和 AnyTLS 内核）](https://github.com/zhxddddd/fnf-releases/releases/download/fancyss-v3.6.4-fnf4/fancyssfnf_3.6.4-fnf4_hnd_v8_lite.tar.gz) |
-| 梅林 · `qca` | v3.6.4-fnf4 | [Full（包含 Xray 和 AnyTLS 内核）](https://github.com/zhxddddd/fnf-releases/releases/download/fancyss-v3.6.4-fnf4/fancyssfnf_3.6.4-fnf4_qca_full.tar.gz) · [Lite（包含 Xray 和 AnyTLS 内核）](https://github.com/zhxddddd/fnf-releases/releases/download/fancyss-v3.6.4-fnf4/fancyssfnf_3.6.4-fnf4_qca_lite.tar.gz) |
-| 梅林 · `mtk` | v3.6.4-fnf4 | [Full（包含 Xray 和 AnyTLS 内核）](https://github.com/zhxddddd/fnf-releases/releases/download/fancyss-v3.6.4-fnf4/fancyssfnf_3.6.4-fnf4_mtk_full.tar.gz) · [Lite（包含 Xray 和 AnyTLS 内核）](https://github.com/zhxddddd/fnf-releases/releases/download/fancyss-v3.6.4-fnf4/fancyssfnf_3.6.4-fnf4_mtk_lite.tar.gz) |
-| 梅林 · `ipq32` | v3.6.4-fnf4 | [Full（包含 Xray 和 AnyTLS 内核）](https://github.com/zhxddddd/fnf-releases/releases/download/fancyss-v3.6.4-fnf4/fancyssfnf_3.6.4-fnf4_ipq32_full.tar.gz) · [Lite（包含 Xray 和 AnyTLS 内核）](https://github.com/zhxddddd/fnf-releases/releases/download/fancyss-v3.6.4-fnf4/fancyssfnf_3.6.4-fnf4_ipq32_lite.tar.gz) |
-| 梅林 · `ipq64` | v3.6.4-fnf4 | [Full（包含 Xray 和 AnyTLS 内核）](https://github.com/zhxddddd/fnf-releases/releases/download/fancyss-v3.6.4-fnf4/fancyssfnf_3.6.4-fnf4_ipq64_full.tar.gz) · [Lite（包含 Xray 和 AnyTLS 内核）](https://github.com/zhxddddd/fnf-releases/releases/download/fancyss-v3.6.4-fnf4/fancyssfnf_3.6.4-fnf4_ipq64_lite.tar.gz) |
+| 梅林 · `arm` | v3.6.4-fnf4 | [Full](https://github.com/zhxddddd/fnf-releases/releases/download/fancyss-v3.6.4-fnf4/fancyssfnf_3.6.4-fnf4_arm_full.tar.gz) · [Lite](https://github.com/zhxddddd/fnf-releases/releases/download/fancyss-v3.6.4-fnf4/fancyssfnf_3.6.4-fnf4_arm_lite.tar.gz) |
+| 梅林 · `hnd` | v3.6.4-fnf4 | [Full](https://github.com/zhxddddd/fnf-releases/releases/download/fancyss-v3.6.4-fnf4/fancyssfnf_3.6.4-fnf4_hnd_full.tar.gz) · [Lite](https://github.com/zhxddddd/fnf-releases/releases/download/fancyss-v3.6.4-fnf4/fancyssfnf_3.6.4-fnf4_hnd_lite.tar.gz) |
+| 梅林 · `hnd_v8` | v3.6.4-fnf4 | [Full](https://github.com/zhxddddd/fnf-releases/releases/download/fancyss-v3.6.4-fnf4/fancyssfnf_3.6.4-fnf4_hnd_v8_full.tar.gz) · [Lite](https://github.com/zhxddddd/fnf-releases/releases/download/fancyss-v3.6.4-fnf4/fancyssfnf_3.6.4-fnf4_hnd_v8_lite.tar.gz) |
+| 梅林 · `qca` | v3.6.4-fnf4 | [Full](https://github.com/zhxddddd/fnf-releases/releases/download/fancyss-v3.6.4-fnf4/fancyssfnf_3.6.4-fnf4_qca_full.tar.gz) · [Lite](https://github.com/zhxddddd/fnf-releases/releases/download/fancyss-v3.6.4-fnf4/fancyssfnf_3.6.4-fnf4_qca_lite.tar.gz) |
+| 梅林 · `mtk` | v3.6.4-fnf4 | [Full](https://github.com/zhxddddd/fnf-releases/releases/download/fancyss-v3.6.4-fnf4/fancyssfnf_3.6.4-fnf4_mtk_full.tar.gz) · [Lite](https://github.com/zhxddddd/fnf-releases/releases/download/fancyss-v3.6.4-fnf4/fancyssfnf_3.6.4-fnf4_mtk_lite.tar.gz) |
+| 梅林 · `ipq32` | v3.6.4-fnf4 | [Full](https://github.com/zhxddddd/fnf-releases/releases/download/fancyss-v3.6.4-fnf4/fancyssfnf_3.6.4-fnf4_ipq32_full.tar.gz) · [Lite](https://github.com/zhxddddd/fnf-releases/releases/download/fancyss-v3.6.4-fnf4/fancyssfnf_3.6.4-fnf4_ipq32_lite.tar.gz) |
+| 梅林 · `ipq64` | v3.6.4-fnf4 | [Full](https://github.com/zhxddddd/fnf-releases/releases/download/fancyss-v3.6.4-fnf4/fancyssfnf_3.6.4-fnf4_ipq64_full.tar.gz) · [Lite](https://github.com/zhxddddd/fnf-releases/releases/download/fancyss-v3.6.4-fnf4/fancyssfnf_3.6.4-fnf4_ipq64_lite.tar.gz) |
 
 [此应用的全部版本 / All versions](https://github.com/zhxddddd/fnf-releases/blob/main/RELEASES.md#fancyss)
 
-[原版上游及机型对照 / Upstream](https://github.com/hq450/fancyss) · [Foo&Friends. 官网 / Foo&Friends. Website](https://www.fnf.xyz/)
+[原版上游 / Upstream](https://github.com/hq450/fancyss) · [Foo&Friends. 官网 / Foo&Friends. Website](https://www.fnf.xyz/)
+
+### 版本选择
+
+3.6.4-fnf4 的 Full 和 Lite 均内置 Xray 和 AnyTLS。需要 NaïveProxy 或独立的 TUIC 客户端时，请选择 Full。
+
+旧版 3.5.30-fnf3 只有 Full 内置 AnyTLS。
 
 ### 安装
 
