@@ -3,15 +3,15 @@
   "platforms": {
     "windows": {
       "stable": "fnf-official-client-windows-v1.0.2-fnf1",
-      "beta": null
+      "beta": "fnf-official-client-windows-v1.0.3-fnf1-beta"
     },
     "macos": {
       "stable": "fnf-official-client-macos-v1.0.2-fnf1",
-      "beta": null
+      "beta": "fnf-official-client-macos-v1.0.3-fnf1-beta"
     },
     "android": {
       "stable": "fnf-official-client-android-v1.0.2-fnf1",
-      "beta": null
+      "beta": "fnf-official-client-android-v1.0.3-fnf1-beta"
     }
   }
 }
