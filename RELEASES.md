@@ -60,9 +60,12 @@
 
 ## Foo&Friends. Official Client
 
-- [Windows v1.0.2-fnf1](https://github.com/zhxddddd/fnf-releases/releases/tag/fnf-official-client-windows-v1.0.2-fnf1) · 当前版本
-- [macOS v1.0.2-fnf1](https://github.com/zhxddddd/fnf-releases/releases/tag/fnf-official-client-macos-v1.0.2-fnf1) · 当前版本
-- [Android v1.0.2-fnf1](https://github.com/zhxddddd/fnf-releases/releases/tag/fnf-official-client-android-v1.0.2-fnf1) · 当前版本
+- [Windows v1.1.0-fnf1](https://github.com/zhxddddd/fnf-releases/releases/tag/fnf-official-client-windows-v1.1.0-fnf1) · 当前版本
+- [macOS v1.1.0-fnf1](https://github.com/zhxddddd/fnf-releases/releases/tag/fnf-official-client-macos-v1.1.0-fnf1) · 当前版本
+- [Android v1.1.0-fnf1](https://github.com/zhxddddd/fnf-releases/releases/tag/fnf-official-client-android-v1.1.0-fnf1) · 当前版本
+- [Windows v1.0.2-fnf1](https://github.com/zhxddddd/fnf-releases/releases/tag/fnf-official-client-windows-v1.0.2-fnf1)
+- [macOS v1.0.2-fnf1](https://github.com/zhxddddd/fnf-releases/releases/tag/fnf-official-client-macos-v1.0.2-fnf1)
+- [Android v1.0.2-fnf1](https://github.com/zhxddddd/fnf-releases/releases/tag/fnf-official-client-android-v1.0.2-fnf1)
 - [Windows v1.0.1-fnf1](https://github.com/zhxddddd/fnf-releases/releases/tag/fnf-official-client-windows-v1.0.1-fnf1)
 - [macOS v1.0.1-fnf1](https://github.com/zhxddddd/fnf-releases/releases/tag/fnf-official-client-macos-v1.0.1-fnf1)
 - [Android v1.0.1-fnf1](https://github.com/zhxddddd/fnf-releases/releases/tag/fnf-official-client-android-v1.0.1-fnf1)
